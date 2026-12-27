@@ -1,8 +1,8 @@
 # microwave-rule
 
-![slug](https://img.shields.io/badge/slug-u--luna--dev--one--polite--rule--for--the--office--microwave--8f0b5816-blue)
-![owner](https://img.shields.io/badge/owner-GwoWfMyhw6xgNciLaPZusnB91PFAg2gZXtZytuTFVWtj-green)
-![repo](https://img.shields.io/badge/repo-microwave--rule-orange)
+[![make.fun](https://make.fun/badge/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816.svg)](https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816)
+[![rank](https://make.fun/badge/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816/a5044673838-gif/microwave-rule/rank.svg)](https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816)
+[![reward](https://make.fun/badge/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816/a5044673838-gif/microwave-rule/reward.svg)](https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816)
 
 > One short, ultra-polite, funny rule to tape on a shared office microwave — recognisably true, punchy enough to read while your lunch spins.
 
@@ -12,7 +12,7 @@ Everyone has opened the office microwave to someone else's splatter, smelled yes
 
 ## Competition
 
-Entry for the make.fun competition `u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816`: one rule, at most 160 characters, written to `output/entry.txt` by `main.py`.
+Entry for the make.fun competition [u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816](https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816): one rule, at most 160 characters, written to `output/entry.txt` by `main.py`.
 
 ## Run it
 
